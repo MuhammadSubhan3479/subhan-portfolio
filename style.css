@@ -1480,4 +1480,12 @@ a:focus-visible {
         animation: none;
     }
 }
-
+.project-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid currentColor;
+}
+.project-link:hover { opacity: 0.7; }
